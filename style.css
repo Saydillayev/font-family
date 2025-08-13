@@ -1,0 +1,40 @@
+header{
+    width: 1900px;
+    height: 70px;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    gap: 1000px;
+    align-items: center;
+    
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+nav{
+    display: flex;
+    gap: 40px;
+}
+.div1{
+    width: 350px;
+    height: 150px;
+    text-align: center;
+  margin: auto;
+}
+h1{
+font-size: 65px;
+}
+.Div div{
+    width: 400px;
+    height: 400px;
+    gap: 20px;
+}
+.Div{
+      display: flex;
+justify-content: space-evenly;
+    flex-wrap: wrap;
+       gap: 100px;
+       margin: 100px;
+    
+}
